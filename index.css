@@ -1,14 +1,121 @@
-*{}
-*body{
-background: linear-gradient(135deg, #000000 0%, #80ffd7 100%);
-min-height:100vh;
-display: flex;
-justify-content: center;
-align-itens:center;
-paddind:20px;
+/* Configurações Gerais e Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-.container{
-    background-color:#eeeeee;
-    width:100%;
-    paddind:
+
+body {
+    background: linear-gradient(135deg, #88aa99 0%, #ffffff 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container do Formulário */
+.container {
+    background-color: #eeeeee;
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 75px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    color: #333333;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 28px;
+}
+
+/* Fieldset e Legend */
+fieldset {
+    border: 3px dashed #333333;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #555555;
+    padding: 0 10px;
+}
+
+/* Grupos de Inputs */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #4a5568;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* Estilização dos campos de texto, select e textarea */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+    color: #1e293b;
+    transition: all 0.3s ease;
+}
+
+/* Efeito de Foco Profissional (UX) */
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #ea667e;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+}
+
+/* Alinhamento de Radio Buttons */
+.input-group-inline {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-group-inline label {
+    margin-bottom: 0;
+}
+
+.radio-label {
+    margin-right: 20px;
+    font-weight: normal !important;
+}
+
+/* Botão de Envio */
+button[type="submit"] {
+    width: 100%;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #5a67d8;
+}
+
+button[type="submit"]:active {
+    transform: scale(0.98);
 }
