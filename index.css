@@ -1,0 +1,14 @@
+*{}
+*body{
+background: linear-gradient(135deg, #000000 0%, #80ffd7 100%);
+min-height:100vh;
+display: flex;
+justify-content: center;
+align-itens:center;
+paddind:20px;
+}
+.container{
+    background-color:#eeeeee;
+    width:100%;
+    paddind:
+}
